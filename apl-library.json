@@ -1,0 +1,20 @@
+{
+  "name": "autoapi",
+  "package": "sphinx-autoapi",
+  "version": "1.0.0",
+  "title": "مكتبة autoapi للغة APL",
+  "description": "مكتبة autoapi للغة APL. كلمات عربية للغة APL تلف حزمة autoapi.",
+  "entry": "autoapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-autoapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "autoapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-autoapi"
+}
